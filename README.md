@@ -4,11 +4,11 @@
 A web-based application designed to manage cafe operations, including menu management, customer orders, billing and sales records.
 
 ## Team Members
-1. Student 1
-2. Student 2
-3. Student 3
-4. Student 4
-5. Student 5
+1. Prasad
+2. Om
+3. Vedant
+4. Adesh
+5. Megha
 
 ## Project Domain
 Web Application
