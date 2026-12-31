@@ -14,7 +14,7 @@ A web-based application designed to manage cafe operations, including menu manag
 Web Application
 
 ## Tools and Technologies
-- HTMLA web-based application designed to manage cafe operations, including menu management, customer orders, billing and sales records.
+- HTML
 - CSS
 - JavaScript
 - GitHub
