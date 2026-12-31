@@ -28,4 +28,3 @@ Web Application
 - Menu Management
 - Customer Order Management
 - Billing Management
-- Sales Records
