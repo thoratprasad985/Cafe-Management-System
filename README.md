@@ -23,3 +23,9 @@ Web Application
 ## Branching Strategy
 - main – Stable project version.
 - feature/* – Used to develop individual features.
+
+## Features
+- Menu Management
+- Customer Order Management
+- Billing Management
+- Sales Records
